@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { products } from './data/products';
-import { CartItem, Product } from './types';
+import type { CartItem, Product } from './types';
 import './index.css';
 
 const App: React.FC = () => {
